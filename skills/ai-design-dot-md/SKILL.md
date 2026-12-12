@@ -42,7 +42,7 @@ If no extractable tokens are found (minified CSS, no custom properties, framewor
 
 ### Create mode
 
-Elicit: brand name, 2–3 personality adjectives, primary color or hex, secondary/accent colors, preferred typeface (or "system" if unspecified), corner style (sharp / soft / pill), density (compact / comfortable / spacious).
+Elicit: brand name, 2–3 personality words (concrete, physical-object words such as "warm, mechanical, opinionated" — not words that fit any brand, such as "modern" or "clean"), primary color or hex, secondary/accent colors, preferred typeface (or "system" if unspecified), corner style (sharp / soft / pill), density (compact / comfortable / spacious).
 
 Exit criterion: `name` and at least one `primary` color are known before Phase 3.
 
@@ -77,6 +77,8 @@ Write all 8 sections **in this exact order** — no exceptions:
 
 Write **intent**, not raw values. "Warm amber for primary CTAs to evoke energy" beats "button background: #F59E0B" — the YAML tokens carry exact values; the prose carries *why*.
 
+Transplant test: a sentence that could be pasted into another project's DESIGN.md unchanged ("clean, modern, and accessible") gives an agent nothing to act on. Rewrite it around a fact of this project: its users, its subject, its constraints.
+
 Exit criterion: all 8 sections present, in order, no duplicate `##` headings, no section blank.
 
 ---
@@ -92,10 +94,11 @@ Before writing, verify:
 - All `{token.path}` references resolve within the YAML block
 - Sections appear in prescribed order (Overview → Do's & Don'ts)
 - Every don't in section 8 names its replacement do
+- No Overview sentence, do, or don't could be pasted into another project's DESIGN.md unchanged (transplant test, Phase 4)
 
 When updating an existing file: diff against it and preserve rationale not covered by the extraction — do not discard context that wasn't changed. Prose that describes a token no longer defined in the YAML is the exception: drop it and tell the user which lines went, so stale rationale does not ride along under the new tokens.
 
-Exit criterion: file written; passes all 5 checks above.
+Exit criterion: file written; passes all 6 checks above.
 
 ---
 

@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows [SemVer](https://semver.org/).
 
+## [0.8.0] - 2026-12-12
+
+### Added
+
+- `ai-design-dot-md`: transplant test in Phase 4. A sentence that could be pasted into another project's DESIGN.md unchanged ("clean, modern, and accessible") gives an agent nothing to act on; rewrite it around a fact of this project — its users, its subject, its constraints. Phase 5 gains a matching sixth pre-write check covering every Overview sentence, do, and don't.
+
+### Changed
+
+- `ai-design-dot-md`: Create mode elicits 2–3 concrete, physical-object personality words ("warm, mechanical, opinionated") instead of personality adjectives, and rules out words that fit any brand ("modern", "clean").
+
 ## [0.7.0] - 2026-09-01
 
 ### Added
@@ -35,6 +45,7 @@ All notable changes to this project are documented here. Format follows [Keep a 
 
 - Initial release: ai-agents-dot-md, ai-context-dot-md, and ai-design-dot-md skills.
 
+[0.8.0]: https://github.com/robcsaszar/scaffold/releases/tag/v0.8.0
 [0.7.0]: https://github.com/robcsaszar/scaffold/releases/tag/v0.7.0
 [0.6.0]: https://github.com/robcsaszar/scaffold/releases/tag/v0.6.0
 [0.5.0]: https://github.com/robcsaszar/scaffold/releases/tag/v0.5.0
