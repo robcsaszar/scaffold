@@ -49,6 +49,8 @@ cp -r skills/ai-context-dot-md /path/to/project/.claude/skills/
 | [ai-context-dot-md](skills/ai-context-dot-md) | Creates or reviews CONTEXT.md files: hierarchical, LLM-optimized documentation describing what a codebase is, its architecture, domain model, and conventions |
 | [ai-design-dot-md](skills/ai-design-dot-md) | Creates or extracts DESIGN.md files: YAML design tokens plus ordered markdown sections capturing a design system for AI agents |
 
+The rest of my skills and agents are listed at [nhg.design/skills](https://nhg.design/skills).
+
 ## License
 
 [MIT](LICENSE) © Rob Csaszar
